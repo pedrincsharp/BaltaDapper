@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\forms\\usuario\\cadastrousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\forms\\usuario\\cadastrousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CadastroUsuario.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Forms\\Usuario\\CadastroUsuario.cs",
+              "RelativeDocumentMoniker": "BaltaDapper\\Forms\\Usuario\\CadastroUsuario.cs",
+              "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Forms\\Usuario\\CadastroUsuario.cs [Projeto]",
+              "RelativeToolTip": "BaltaDapper\\Forms\\Usuario\\CadastroUsuario.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T21:03:32.354Z",
+              "EditorCaption": " [Projeto]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
