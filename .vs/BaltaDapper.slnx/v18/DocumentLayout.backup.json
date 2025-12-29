@@ -3,60 +3,40 @@
   "WorkspaceRootPath": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9A54B6F5-8BF1-EB8C-8096-C95F543C37B1}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A54B6F5-8BF1-EB8C-8096-C95F543C37B1}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9A54B6F5-8BF1-EB8C-8096-C95F543C37B1}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\forms\\usuario\\vinculousuarioperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A54B6F5-8BF1-EB8C-8096-C95F543C37B1}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\forms\\usuario\\vinculousuarioperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\models\\posttag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\models\\posttag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9A54B6F5-8BF1-EB8C-8096-C95F543C37B1}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\forms\\usuario\\vinculousuarioperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9A54B6F5-8BF1-EB8C-8096-C95F543C37B1}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\forms\\usuario\\vinculousuarioperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9A54B6F5-8BF1-EB8C-8096-C95F543C37B1}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A54B6F5-8BF1-EB8C-8096-C95F543C37B1}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9A54B6F5-8BF1-EB8C-8096-C95F543C37B1}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\forms\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A54B6F5-8BF1-EB8C-8096-C95F543C37B1}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\forms\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\models\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\models\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9A54B6F5-8BF1-EB8C-8096-C95F543C37B1}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\forms\\perfil\\cadastroperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A54B6F5-8BF1-EB8C-8096-C95F543C37B1}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\forms\\perfil\\cadastroperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9A54B6F5-8BF1-EB8C-8096-C95F543C37B1}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\forms\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9A54B6F5-8BF1-EB8C-8096-C95F543C37B1}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\forms\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9A54B6F5-8BF1-EB8C-8096-C95F543C37B1}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\forms\\usuario\\cadastrousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9A54B6F5-8BF1-EB8C-8096-C95F543C37B1}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\forms\\usuario\\cadastrousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\forms\\usuario\\cadastrousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\forms\\usuario\\cadastrousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\forms\\usuario\\cadastrousuario.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\forms\\usuario\\cadastrousuario.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\infrastructure\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\infrastructure\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\forms\\usuario\\cadastrousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\forms\\usuario\\cadastrousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\forms\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\forms\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\forms\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{130E0EB1-4EF1-4CEF-909E-8C77D9BD60DC}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\forms\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{9A54B6F5-8BF1-EB8C-8096-C95F543C37B1}|BaltaDapper\\BaltaDapper.csproj|c:\\users\\joao_\\source\\repos\\baltadapper\\baltadapper\\forms\\perfil\\cadastroperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9A54B6F5-8BF1-EB8C-8096-C95F543C37B1}|BaltaDapper\\BaltaDapper.csproj|solutionrelative:baltadapper\\forms\\perfil\\cadastroperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -71,181 +51,114 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Category.cs",
-              "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Models\\Category.cs",
-              "RelativeDocumentMoniker": "BaltaDapper\\Models\\Category.cs",
-              "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Models\\Category.cs",
-              "RelativeToolTip": "BaltaDapper\\Models\\Category.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "BaltaDapper\\Repositories\\Repository.cs",
+              "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Repositories\\Repository.cs",
+              "RelativeToolTip": "BaltaDapper\\Repositories\\Repository.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAiwC0AAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-28T21:02:10.098Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Post.cs",
-              "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Models\\Post.cs",
-              "RelativeDocumentMoniker": "BaltaDapper\\Models\\Post.cs",
-              "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Models\\Post.cs",
-              "RelativeToolTip": "BaltaDapper\\Models\\Post.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-28T21:02:07Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PostTag.cs",
-              "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Models\\PostTag.cs",
-              "RelativeDocumentMoniker": "BaltaDapper\\Models\\PostTag.cs",
-              "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Models\\PostTag.cs",
-              "RelativeToolTip": "BaltaDapper\\Models\\PostTag.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-28T21:02:03.705Z",
+              "WhenOpened": "2025-12-29T14:43:02.506Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Role.cs",
-              "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Models\\Role.cs",
-              "RelativeDocumentMoniker": "BaltaDapper\\Models\\Role.cs",
-              "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Models\\Role.cs",
-              "RelativeToolTip": "BaltaDapper\\Models\\Role.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAANAAAAAAAAAA==",
+              "Title": "UserProfile.cs",
+              "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Models\\UserProfile.cs",
+              "RelativeDocumentMoniker": "BaltaDapper\\Models\\UserProfile.cs",
+              "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Models\\UserProfile.cs",
+              "RelativeToolTip": "BaltaDapper\\Models\\UserProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-28T21:02:00.519Z",
+              "WhenOpened": "2025-12-29T14:17:57.449Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "UserRole.cs",
-              "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Models\\UserRole.cs",
-              "RelativeDocumentMoniker": "BaltaDapper\\Models\\UserRole.cs",
-              "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Models\\UserRole.cs",
-              "RelativeToolTip": "BaltaDapper\\Models\\UserRole.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "VinculoUsuarioPerfil.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Forms\\Usuario\\VinculoUsuarioPerfil.cs",
+              "RelativeDocumentMoniker": "BaltaDapper\\Forms\\Usuario\\VinculoUsuarioPerfil.cs",
+              "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Forms\\Usuario\\VinculoUsuarioPerfil.cs [Projeto]",
+              "RelativeToolTip": "BaltaDapper\\Forms\\Usuario\\VinculoUsuarioPerfil.cs [Projeto]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-28T21:01:53.333Z",
+              "WhenOpened": "2025-12-29T14:08:59.079Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VinculoUsuarioPerfil.cs",
+              "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Forms\\Usuario\\VinculoUsuarioPerfil.cs",
+              "RelativeDocumentMoniker": "BaltaDapper\\Forms\\Usuario\\VinculoUsuarioPerfil.cs",
+              "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Forms\\Usuario\\VinculoUsuarioPerfil.cs",
+              "RelativeToolTip": "BaltaDapper\\Forms\\Usuario\\VinculoUsuarioPerfil.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAjwIoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T14:14:47.161Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "CadastroUsuario.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Forms\\Usuario\\CadastroUsuario.Designer.cs",
-              "RelativeDocumentMoniker": "BaltaDapper\\Forms\\Usuario\\CadastroUsuario.Designer.cs",
-              "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Forms\\Usuario\\CadastroUsuario.Designer.cs",
-              "RelativeToolTip": "BaltaDapper\\Forms\\Usuario\\CadastroUsuario.Designer.cs",
-              "ViewState": "AgIAAHcAAAAAAAAAAAASwIMAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-28T20:56:46.686Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "CadastroUsuario.cs",
-              "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Forms\\Usuario\\CadastroUsuario.cs",
-              "RelativeDocumentMoniker": "BaltaDapper\\Forms\\Usuario\\CadastroUsuario.cs",
-              "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Forms\\Usuario\\CadastroUsuario.cs",
-              "RelativeToolTip": "BaltaDapper\\Forms\\Usuario\\CadastroUsuario.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAjwBUAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-28T20:54:30.64Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 4,
               "Title": "Menu.cs",
               "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Forms\\Menu.cs",
               "RelativeDocumentMoniker": "BaltaDapper\\Forms\\Menu.cs",
               "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Forms\\Menu.cs",
               "RelativeToolTip": "BaltaDapper\\Forms\\Menu.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAjwA4AAAApAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwBQAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-28T20:47:07.508Z",
+              "WhenOpened": "2025-12-29T14:07:56.287Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 6,
               "Title": "Menu.cs [Projeto]",
               "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Forms\\Menu.cs",
               "RelativeDocumentMoniker": "BaltaDapper\\Forms\\Menu.cs",
               "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Forms\\Menu.cs [Projeto]",
               "RelativeToolTip": "BaltaDapper\\Forms\\Menu.cs [Projeto]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-28T20:45:16.28Z",
+              "WhenOpened": "2025-12-29T14:07:54.149Z",
               "EditorCaption": " [Projeto]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Database.cs",
-              "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Infrastructure\\Database.cs",
-              "RelativeDocumentMoniker": "BaltaDapper\\Infrastructure\\Database.cs",
-              "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Infrastructure\\Database.cs",
-              "RelativeToolTip": "BaltaDapper\\Infrastructure\\Database.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAvAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "CadastroPerfil.cs",
+              "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Forms\\Perfil\\CadastroPerfil.cs",
+              "RelativeDocumentMoniker": "BaltaDapper\\Forms\\Perfil\\CadastroPerfil.cs",
+              "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Forms\\Perfil\\CadastroPerfil.cs",
+              "RelativeToolTip": "BaltaDapper\\Forms\\Perfil\\CadastroPerfil.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAApwBoAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-28T20:24:58.006Z",
+              "WhenOpened": "2025-12-29T14:06:17.605Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "Repository.cs",
-              "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Repositories\\Repository.cs",
-              "RelativeDocumentMoniker": "BaltaDapper\\Repositories\\Repository.cs",
-              "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Repositories\\Repository.cs",
-              "RelativeToolTip": "BaltaDapper\\Repositories\\Repository.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAiwBsAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-28T20:23:31.446Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Tag.cs",
-              "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Models\\Tag.cs",
-              "RelativeDocumentMoniker": "BaltaDapper\\Models\\Tag.cs",
-              "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Models\\Tag.cs",
-              "RelativeToolTip": "BaltaDapper\\Models\\Tag.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-28T20:59:15.769Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Models\\User.cs",
-              "RelativeDocumentMoniker": "BaltaDapper\\Models\\User.cs",
-              "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Models\\User.cs",
-              "RelativeToolTip": "BaltaDapper\\Models\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-28T20:22:15.164Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
               "Title": "CadastroUsuario.cs [Projeto]",
               "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Forms\\Usuario\\CadastroUsuario.cs",
               "RelativeDocumentMoniker": "BaltaDapper\\Forms\\Usuario\\CadastroUsuario.cs",
               "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Forms\\Usuario\\CadastroUsuario.cs [Projeto]",
               "RelativeToolTip": "BaltaDapper\\Forms\\Usuario\\CadastroUsuario.cs [Projeto]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-28T20:56:54.201Z",
+              "WhenOpened": "2025-12-29T14:05:13.045Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CadastroPerfil.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Forms\\Perfil\\CadastroPerfil.cs",
+              "RelativeDocumentMoniker": "BaltaDapper\\Forms\\Perfil\\CadastroPerfil.cs",
+              "ToolTip": "C:\\Users\\joao_\\source\\repos\\BaltaDapper\\BaltaDapper\\Forms\\Perfil\\CadastroPerfil.cs [Projeto]",
+              "RelativeToolTip": "BaltaDapper\\Forms\\Perfil\\CadastroPerfil.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T13:49:27.644Z",
               "EditorCaption": " [Projeto]"
             }
           ]

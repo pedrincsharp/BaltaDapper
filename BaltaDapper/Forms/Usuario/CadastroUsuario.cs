@@ -1,5 +1,6 @@
 ﻿using BaltaDapper.Models;
 using BaltaDapper.Repositories;
+using Microsoft.VisualBasic;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -19,16 +20,24 @@ namespace BaltaDapper.Forms.Usuario
 
         private void btnCadastro_Click(object sender, EventArgs e)
         {
-            User user = new User();
-            user.Name = txtName.Text;
-            user.Email = txtEmail.Text;
-            user.PasswordHash = "HASH";
-            user.Bio = txtBio.Text;
-            user.Image = txtImage.Text;
-            user.Slug = txtSlug.Text;
+            try
+            {
+                User user = new User();
+                user.Name = txtName.Text;
+                user.Email = txtEmail.Text;
+                user.PasswordHash = "HASH";
+                user.Bio = txtBio.Text;
+                user.Image = txtImage.Text;
+                user.Slug = txtSlug.Text;
 
-            var repo = new Repository<User>();
-            repo.Insert(user);
+                var repo = new Repository<User>();
+                repo.Insert(user);
+                Interaction.MsgBox("Usuário cadastrado com sucesso!", MsgBoxStyle.Information, "Sucesso");
+            }
+            catch (Exception ex)
+            {
+                Interaction.MsgBox("Houve uma falha ao cadastrar o usuário", MsgBoxStyle.Critical, "Falha");
+            }
         }
     }
 }

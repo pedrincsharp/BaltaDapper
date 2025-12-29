@@ -4,7 +4,13 @@
     <Compile Update="Forms\Menu.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Forms\Perfil\CadastroPerfil.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Forms\Usuario\CadastroUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\Usuario\VinculoUsuarioPerfil.cs">
       <SubType>Form</SubType>
     </Compile>
   </ItemGroup>

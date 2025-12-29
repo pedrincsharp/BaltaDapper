@@ -65,6 +65,7 @@
             vínculoUsuárioXPerfilToolStripMenuItem.Name = "vínculoUsuárioXPerfilToolStripMenuItem";
             vínculoUsuárioXPerfilToolStripMenuItem.Size = new Size(195, 22);
             vínculoUsuárioXPerfilToolStripMenuItem.Text = "Vínculo Usuário x Perfil";
+            vínculoUsuárioXPerfilToolStripMenuItem.Click += vínculoUsuárioXPerfilToolStripMenuItem_Click;
             // 
             // perfilToolStripMenuItem
             // 
@@ -76,8 +77,9 @@
             // cadastroToolStripMenuItem1
             // 
             cadastroToolStripMenuItem1.Name = "cadastroToolStripMenuItem1";
-            cadastroToolStripMenuItem1.Size = new Size(121, 22);
+            cadastroToolStripMenuItem1.Size = new Size(180, 22);
             cadastroToolStripMenuItem1.Text = "Cadastro";
+            cadastroToolStripMenuItem1.Click += cadastroToolStripMenuItem1_Click;
             // 
             // Menu
             // 

@@ -1,3 +1,4 @@
+using BaltaDapper.Forms.Perfil;
 using BaltaDapper.Forms.Usuario;
 
 namespace BaltaDapper
@@ -11,8 +12,17 @@ namespace BaltaDapper
 
         private void cadastroToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            CadastroUsuario cadastroUsuario = new CadastroUsuario();
-            cadastroUsuario.ShowDialog();
+            new CadastroUsuario().ShowDialog();
+        }
+
+        private void cadastroToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            new CadastroPerfil().ShowDialog();
+        }
+
+        private void vínculoUsuárioXPerfilToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            new VinculoUsuarioPerfil().ShowDialog();
         }
     }
 }

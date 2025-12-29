@@ -17,9 +17,12 @@ public class User
     public string Slug { get; set; } = string.Empty;
     [Write(false)]
     public List<Role> Roles { get; set; }
+    [Write(false)]
+    public List<Profile> Profiles { get; set; }
 
     public User()
     {
         Roles = new List<Role>();
+        Profiles = new List<Profile>();
     }
 }

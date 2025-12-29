@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BaltaDapper")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cdce36d99bd5553e9339216b178b62f634fe84c2")]
 [assembly: System.Reflection.AssemblyProductAttribute("BaltaDapper")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BaltaDapper")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

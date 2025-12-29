@@ -39,4 +39,24 @@ public class Repository<T> where T : class
         using var connection = Database.GetConnection();
         connection.Delete<T>(entity);
     }
+
+    public void InsertMany(IEnumerable<T> entities)
+    {
+        using var connection = Database.GetConnection();
+        connection.Open();
+        using var transaction = connection.BeginTransaction();
+        try
+        {
+            foreach (var entity in entities)
+            {
+                connection.Insert<T>(entity, transaction);
+            }
+            transaction.Commit();
+        }
+        catch
+        {
+            transaction.Rollback();
+            throw;
+        }
+    }
 }
